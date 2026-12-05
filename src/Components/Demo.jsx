@@ -43,11 +43,9 @@ const Demo = () => {
                     id='second-name'
                     >mehta</h1>
        
-                    <h3 className='text-red-500 font-bold text-4xl mt-10'>Frontend Developer</h3>
+                    <h3 className='text-red-500 font-bold text-4xl mt-10'>Full Stack Developer</h3>
                     <p className='text-xl mt-4'>
-                    I design and develop interactive web experiences using
-                    React, Tailwind CSS and GSAP with a strong focus on clean
-                    UI, performance and animations.
+                    Full-stack developer who learns by building. Projects like JobSphere and Globerra, made with React, Node.js, Express and MongoDB, with attention to detail from database to animation.
                     </p>
        
                 </div>

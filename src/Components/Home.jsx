@@ -7,6 +7,7 @@ import Footer from './Footer'
 
 const Home = () => {
   return (
+    <>
      <div className='w-full min-h-screen bg-black  text-white '>
         <Navbar/>
         <Demo/>
@@ -14,6 +15,7 @@ const Home = () => {
         <Skills/>
         <Footer/>
     </div>
+    </>
   )
 }
 
